@@ -211,10 +211,10 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Your Name**
 
-- 💼 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- 🐱 GitHub: [@yourusername](https://github.com/yourusername)
-- 📧 Email: your.email@example.com
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
+- 💼 LinkedIn: [ LinkedIn Profile](https://www.linkedin.com/in/anas-emad-mousa)
+- 🐱 GitHub: @anasemadsayed
+- 📧 Email: anasemadmousa@gmail.com
+
 
 ---
 
